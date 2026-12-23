@@ -1,6 +1,6 @@
 title: Academic Typst Slides
-author: Local template
-version: 1.0.0
+author: Jose Toledo Luna
+version: 1.1.0
 quarto-required: ">=1.9.0"
 contributes:
   formats:

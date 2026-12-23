@@ -25,6 +25,9 @@ $endif$
 $if(fontsize)$
   fontsize: $fontsize$,
 $endif$
+$if(par-spacing)$
+  par-spacing: $par-spacing$,
+$endif$
 $if(slide-aspect)$
   aspect: "$slide-aspect$",
 $endif$

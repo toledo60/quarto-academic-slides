@@ -5,3 +5,5 @@ _site/
 *.png
 *.typ
 !_extensions/**/*.typ
+
+/.luarc.json

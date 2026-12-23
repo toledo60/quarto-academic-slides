@@ -18,10 +18,11 @@
 ]
 #let slide(title: none, body) = {
   pagebreak(weak: true)
-  if title != none {
+  if title != none and title != [] {
     block(above: 3mm, below: 4mm)[
       #text(size: 19pt, fill: dark-blue, weight: "regular", title)
     ]
+    v(10pt)
   }
   body
 }
@@ -36,14 +37,14 @@
 }
 #let presentation(title: none, subtitle: none, authors: (), date: none,
   font: "Arial", codefont: "Menlo", mathfont: "STIX Two Math",
-  fontsize: 14pt, aspect: "4:3", numbers: false, body) = {
+  fontsize: 14pt, aspect: "4:3", numbers: false, par-spacing: 10pt, body) = {
   assert(aspect in ("4:3", "16:9"), message: "slide-aspect must be 4:3 or 16:9")
   set page(width: if aspect == "16:9" { 160mm } else { 128mm }, height: 96mm,
     margin: (left: 5mm, right: 5mm, top: 5mm, bottom: 7mm), numbering: none,
     footer: if numbers { align(right, text(size: 9pt, fill: dark-gray,
       context counter(page).display("1"))) } else { none })
   set text(font: font, size: fontsize, fill: black-gray, ligatures: false)
-  set par(leading: 0.65em, spacing: 0.7em)
+  set par(leading: 0.65em, spacing: 0.7em + par-spacing)
   set heading(numbering: none)
   show raw: set text(font: codefont, size: 0.8em)
   show math.equation: set text(font: mathfont)

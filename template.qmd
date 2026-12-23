@@ -4,16 +4,18 @@ format:
   academic-slides-typst: default
 author: "Your Name"
 date: "2026-10-11"
-slide-aspect: "4:3"
+slide-aspect: "16:9"
 slide-numbers: false
 ---
 
 ## Motivation
 
 - PDF slides compiled with Typst.
+
 - Dark blue titles and restrained gray accents.
   - Second-level items use a dash.
     - Third-level items use a square.
+
 - [A highlighted result]{.al} with [positive]{.alg}, [negative]{.alr}, and [neutral]{.alb} alerts.
 
 # Main Results
@@ -21,6 +23,7 @@ slide-numbers: false
 ## Mathematics and propositions
 
 ::: {.proposition title="Proposition 1"}
+
 For independent observations with finite variance,
 
 $$
